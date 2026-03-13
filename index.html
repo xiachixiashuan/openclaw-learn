@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw 学习站</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#e0e0e0;background:#0d1117}.navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:rgba(13,17,23,0.95);position:fixed;width:100%;top:0;z-index:100;border-bottom:1px solid #30363d}.logo{display:flex;align-items:center;gap:0.5rem}.lobster{font-size:2rem}.brand{font-size:1.5rem;font-weight:bold;color:#ff7b72}.nav-links{display:flex;list-style:none;gap:2rem}.nav-links a{color:#8b949e;text-decoration:none;transition:color 0.3s}.nav-links a:hover,.nav-links a.active{color:#58a6ff}.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6rem 2rem 4rem;background:linear-gradient(180deg,#0d1117 0%,#161b22 100%)}.hero h1{font-size:4rem;margin-bottom:0.5rem}.hero h1 span{color:#ff7b72}.tagline{font-size:1.5rem;color:#8b949e;margin-bottom:1rem}.description{font-size:1.1rem;color:#6e7681;margin-bottom:2rem}.cta-buttons{display:flex;gap:1rem;justify-content:center}.btn{padding:0.8rem 2rem;border-radius:6px;text-decoration:none;font-weight:600;transition:all 0.3s}.btn-primary{background:#238636;color:#fff}.btn-primary:hover{background:#2ea043}.btn-secondary{background:transparent;color:#58a6ff;border:1px solid #30363d}.btn-secondary:hover{border-color:#58a6ff}.section{padding:4rem 2rem;max-width:1200px;margin:0 auto}.section-title{font-size:2.5rem;text-align:center;margin-bottom:3rem;color:#f0f6fc}.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}.feature-card{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;transition:border-color 0.3s}.feature-card:hover{border-color:#58a6ff}.feature-icon{font-size:2rem;margin-bottom:0.5rem}.feature-card h3{margin-bottom:0.5rem;color:#f0f6fc}.feature-card p{color:#8b949e;font-size:0.9rem}.code-block{background:#161b22;border-radius:6px;overflow:hidden;border:1px solid #30363d;margin:1rem 0}.code-header{display:flex;justify-content:space-between;padding:0.75rem 1rem;background:#21262d;border-bottom:1px solid #30363d}.code-title{color:#8b949e;font-size:0.85rem}.copy-btn{background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:0.25rem 0.75rem;border-radius:4px;cursor:pointer;font-size:0.8rem}.code-block pre{padding:1rem;overflow-x:auto;margin:0}.code-block code{color:#79c0ff;font-family:monospace;font-size:0.9rem}.note{margin-top:1rem;color:#6e7681;font-size:0.9rem}.content-block{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d}.content-block h3{color:#ff7b72;margin:1.5rem 0 0.5rem}.content-block h3:first-child{margin-top:0}.content-block p,.content-block li{color:#c9d1d9}.content-block ul{margin-left:1.5rem}.content-block strong{color:#ff7b72}.path-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}.path-card{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;position:relative}.path-level{position:absolute;top:0.75rem;right:0.75rem;font-size:0.75rem;padding:0.2rem 0.6rem;background:#21262d;border-radius:12px;color:#7ee787}.path-card h3{margin-bottom:0.5rem;color:#f0f6fc}.path-card p{color:#8b949e;margin-bottom:1rem;font-size:0.9rem}.path-card a{color:#58a6ff;text-decoration:none;font-weight:500}.arch-diagram{display:flex;flex-direction:column;align-items:center;gap:1rem}.arch-layer{background:#161b22;padding:1.5rem 2rem;border-radius:6px;border:1px solid #30363d;text-align:center;width:100%;max-width:500px}.arch-layer.gateway{border-color:#ff7b72;background:#1a1a24}.arch-title{font-weight:bold;margin-bottom:0.5rem;color:#f0f6fc}.arch-items{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}.arch-items span{background:#21262d;padding:0.3rem 0.8rem;border-radius:4px;font-size:0.85rem;color:#8b949e}.arch-arrow{color:#30363d;font-size:1.5rem}footer{text-align:center;padding:2rem;color:#6e7681;border-top:1px solid #30363d;margin-top:4rem}
+    </style>
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><span class="lobster">🦞</span><span class="brand">OpenClaw</span></div>
+<ul class="nav-links">
+<li><a href="index.html" class="active">首页</a></li>
+<li><a href="docs/index.html">文档</a></li>
+<li><a href="advanced/index.html">进阶</a></li>
+<li><a href="cases/index.html">案例</a></li>
+<li><a href="about/index.html">关于</a></li>
+</ul>
+</nav>
+<section class="hero">
+<h1>OpenClaw <span>🦞</span></h1>
+<p class="tagline">Any OS Gateway for AI Agents</p>
+<p class="description">连接 WhatsApp、Telegram、Discord、iMessage 等聊天应用到 AI Agent<br>打造你专属的自托管 AI 助手</p>
+<div class="cta-buttons">
+<a href="docs/index.html" class="btn btn-primary">开始学习</a>
+<a href="https://docs.openclaw.ai" target="_blank" class="btn btn-secondary">官方文档</a>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title">为什么选择 OpenClaw？</h2>
+<div class="feature-grid">
+<div class="feature-card"><div class="feature-icon">🏠</div><h3>自托管</h3><p>运行在你自己硬件上，数据完全由你掌控，不依赖第三方服务</p></div>
+<div class="feature-card"><div class="feature-icon">📱</div><h3>多通道</h3><p>一个 Gateway 同时支持 WhatsApp、Telegram、Discord、iMessage</p></div>
+<div class="feature-card"><div class="feature-icon">🤖</div><h3>Agent 原生</h3><p>专为 AI 编程 Agent 设计，支持工具调用、会话管理、多 Agent 路由</p></div>
+<div class="feature-card"><div class="feature-icon">📦</div><h3>开源免费</h3><p>MIT 许可证，社区驱动，完全免费使用</p></div>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title">快速开始</h2>
+<div class="code-block">
+<div class="code-header"><span class="code-title">安装 OpenClaw</span><button class="copy-btn" onclick="navigator.clipboard.writeText(this.closest('.code-block').querySelector('code').textContent)">复制</button></div>
+<pre><code># 安装
+npm install -g openclaw@latest
+
+# 初始化并安装服务
+openclaw onboard --install-daemon
+
+# 登录通道
+openclaw channels login
+
+# 启动 Gateway
+openclaw gateway --port 18789</code></pre>
+</div>
+<p class="note">📌 需要 Node.js 22+ 或 24+，以及一个 AI Provider 的 API Key</p>
+</section>
+<section class="section">
+<h2 class="section-title">什么是 OpenClaw？</h2>
+<div class="content-block">
+<p>OpenClaw 是一个<strong>自托管网关</strong>，将你喜欢的聊天应用（WhatsApp、Telegram、Discord、iMessage 等）连接到 AI 编程 Agent（如 Pi）。只需要在你的电脑或服务器上运行一个 Gateway 进程，它就成为你的消息应用和随时可用的 AI 助手之间的桥梁。</p>
+<h3>谁适合使用？</h3>
+<p>想要拥有个人 AI 助手、希望掌控自己数据、不依赖托管服务的开发者和高级用户。</p>
+<h3>核心特性</h3>
+<ul>
+<li><strong>多通道网关：</strong>一个 Gateway 同时连接多个聊天平台</li>
+<li><strong>插件扩展：</strong>支持 Mattermost 等更多平台</li>
+<li><strong>多 Agent 路由：</strong>隔离的会话，每个 Agent 独立工作空间</li>
+<li><strong>媒体支持：</strong>发送接收图片、音频、文档</li>
+<li><strong>Web 控制台：</strong>浏览器 Dashboard 进行聊天和配置</li>
+<li><strong>移动节点：</strong>iOS 和 Android 配对，支持语音、相机等功能</li>
+</ul>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title">工作原理</h2>
+<div class="arch-diagram">
+<div class="arch-layer"><div class="arch-title">📱 聊天应用</div><div class="arch-items"><span>WhatsApp</span><span>Telegram</span><span>Discord</span><span>iMessage</span></div></div>
+<div class="arch-arrow">⬇️</div>
+<div class="arch-layer gateway"><div class="arch-title">🦞 OpenClaw Gateway</div><div class="arch-items"><span>通道管理</span><span>会话路由</span><span>消息转发</span></div></div>
+<div class="arch-arrow">⬇️</div>
+<div class="arch-layer"><div class="arch-title">🤖 AI Agent (Pi)</div><div class="arch-items"><span>理解意图</span><span>执行工具</span><span>生成回复</span></div></div>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title">学习路径</h2>
+<div class="path-grid">
+<div class="path-card"><div class="path-level">🌱 初学者</div><h3>入门指南</h3><p>安装配置、基本概念、第一个 Agent</p><a href="docs/index.html">开始 →</a></div>
+<div class="path-card"><div class="path-level">🌿 进阶</div><h3>高级功能</h3><p>多 Agent、通道配置、安全控制</p><a href="advanced/index.html">继续 →</a></div>
+<div class="path-card"><div class="path-level">🌳 专家</div><h3>实战案例</h3><p>真实项目、自动化工作流</p><a href="cases/index.html">探索 →</a></div>
+</div>
+</section>
+<footer><p>OpenClaw 学习站 | 基于官方文档构建</p></footer>
+</body>
+</html>

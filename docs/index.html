@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文档 - OpenClaw 学习站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#e0e0e0;background:#0d1117}.navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:rgba(13,17,23,0.95);position:fixed;width:100%;top:0;z-index:100;border-bottom:1px solid #30363d}.logo{display:flex;align-items:center;gap:0.5rem}.lobster{font-size:2rem}.brand{font-size:1.5rem;font-weight:bold;color:#ff7b72}.nav-links{display:flex;list-style:none;gap:2rem}.nav-links a{color:#8b949e;text-decoration:none;transition:color 0.3s}.nav-links a:hover,.nav-links a.active{color:#58a6ff}.main{padding:6rem 2rem 2rem;max-width:1200px;margin:0 auto}.section-title{font-size:2rem;margin-bottom:2rem;color:#f0f6fc;border-bottom:1px solid #30363d;padding-bottom:0.5rem}.doc-card{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;margin-bottom:1rem}.doc-card h3{color:#ff7b72;margin-bottom:0.5rem}.doc-card p{color:#8b949e;font-size:0.95rem;margin-bottom:1rem}.doc-card code{background:#21262d;padding:0.2rem 0.5rem;border-radius:4px;color:#79c0ff;font-size:0.85rem}.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}.step{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;margin-bottom:1rem}.step-num{background:#ff7b72;color:#fff;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:bold;margin-right:0.5rem}.step h3{display:inline;color:#f0f6fc}.step pre{background:#21262d;padding:1rem;border-radius:6px;margin-top:1rem;overflow-x:auto}.step code{color:#79c0ff;font-size:0.9rem}footer{text-align:center;padding:2rem;color:#6e7681;border-top:1px solid #30363d;margin-top:4rem}
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><span class="lobster">🦞</span><span class="brand">OpenClaw</span></div>
+<ul class="nav-links">
+<li><a href="../index.html">首页</a></li>
+<li><a href="index.html" class="active">文档</a></li>
+<li><a href="../advanced/index.html">进阶</a></li>
+<li><a href="../cases/index.html">案例</a></li>
+<li><a href="../about/index.html">关于</a></li>
+</ul>
+</nav>
+<div class="main">
+<h1 class="section-title">📚 文档中心</h1>
+<p style="color:#8b949e;margin-bottom:2rem">从零开始学习 OpenClaw，掌握核心概念和基本操作</p>
+
+<div class="doc-grid">
+<div class="doc-card"><h3>📦 安装指南</h3><p>使用 npm 全局安装 OpenClaw，需要 Node.js 22+ 或 24+</p><code>npm install -g openclaw@latest</code></div>
+<div class="doc-card"><h3>🚀 快速开始</h3><p>5 分钟内启动你的第一个 Gateway</p><code>openclaw onboard --install-daemon</code></div>
+<div class="doc-card"><h3>💬 通道配置</h3><p>连接 WhatsApp、Telegram、Discord 等聊天平台</p><code>openclaw channels login</code></div>
+<div class="doc-card"><h3>⚙️ 配置参考</h3><p>完整配置选项和示例</p><code>~/.openclaw/openclaw.json</code></div>
+</div>
+
+<h2 class="section-title" style="margin-top:3rem">安装步骤</h2>
+<div class="step"><span class="step-num">1</span><h3>安装 Node.js</h3><p>推荐使用 Node.js 24，或使用 Node.js 22 LTS (22.16+)</p></div>
+<div class="step"><span class="step-num">2</span><h3>安装 OpenClaw</h3><pre><code>npm install -g openclaw@latest</code></pre></div>
+<div class="step"><span class="step-num">3</span><h3>初始化配置</h3><pre><code>openclaw onboard --install-daemon</code></pre><p style="margin-top:0.5rem;color:#8b949e">这会启动交互式向导，引导你完成配置</p></div>
+<div class="step"><span class="step-num">4</span><h3>登录通道</h3><pre><code>openclaw channels login</code></pre></div>
+<div class="step"><span class="step-num">5</span><h3>启动 Gateway</h3><pre><code>openclaw gateway --port 18789</code></pre></div>
+
+<h2 class="section-title" style="margin-top:3rem">核心概念</h2>
+<div class="doc-card"><h3>🤖 Agent</h3><p>Agent 是具有独立工作空间的大脑，包含自己的文件、AGENTS.md/SOUL.md/USER.md、状态目录和会话存储。默认情况下 OpenClaw 运行单个 Agent (id: main)。</p></div>
+<div class="doc-card"><h3>🔗 Channel</h3><p>通道是连接 Gateway 和聊天应用的桥梁。支持 WhatsApp、Telegram、Discord、iMessage 等。每个通道可以有独立的账号。</p></div>
+<div class="doc-card"><h3>💭 Session</h3><p>会话是 Agent 与用户之间的对话上下文。直接消息会折叠到共享的 main 会话，群组消息则是隔离的。</p></div>
+<div class="doc-card"><h3>🧩 Skill</h3><p>技能是扩展 Agent 能力的模块化工具集。可从 ClawHub 安装或自行创建。</p></div>
+
+<h2 class="section-title" style="margin-top:3rem">配置示例</h2>
+<div class="step"><h3>基本配置</h3><pre><code>{
+  "channels": {
+    "whatsapp": {
+      "allowFrom": ["+15555550123"]
+    }
+  }
+}</code></pre></div>
+<div class="step"><h3>多 Agent 配置</h3><pre><code>{
+  "agents": {
+    "list": [
+      { "id": "coding", "workspace": "~/.openclaw/workspace-coding" },
+      { "id": "social", "workspace": "~/.openclaw/workspace-social" }
+    ]
+  },
+  "bindings": [
+    { "agentId": "coding", "channel": "telegram", "account": "default" }
+  ]
+}</code></pre></div>
+</div>
+<footer><p>OpenClaw 学习站 | 基于官方文档构建</p></footer>
+</body>
+</html>

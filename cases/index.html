@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>案例 - OpenClaw 学习站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#e0e0e0;background:#0d1117}.navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:rgba(13,17,23,0.95);position:fixed;width:100%;top:0;z-index:100;border-bottom:1px solid #30363d}.logo{display:flex;align-items:center;gap:0.5rem}.lobster{font-size:2rem}.brand{font-size:1.5rem;font-weight:bold;color:#ff7b72}.nav-links{display:flex;list-style:none;gap:2rem}.nav-links a{color:#8b949e;text-decoration:none;transition:color 0.3s}.nav-links a:hover,.nav-links a.active{color:#58a6ff}.main{padding:6rem 2rem 2rem;max-width:1200px;margin:0 auto}.section-title{font-size:2rem;margin-bottom:2rem;color:#f0f6fc;border-bottom:1px solid #30363d;padding-bottom:0.5rem}.case{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;margin-bottom:1.5rem}.case-header{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}.case-icon{font-size:2rem}.case h3{color:#f0f6fc;flex:1}.case-tags{display:flex;gap:0.5rem;flex-wrap:wrap}.tag{background:#21262d;color:#8b949e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.75rem}.tag.review{color:#f0883e}.tag.github{color:#a371f7}.tag.automation{color:#7ee787}.tag.skills{color:#79c0ff}.case p{color:#c9d1d9;margin-bottom:1rem}.case pre{background:#21262d;padding:1rem;border-radius:6px;overflow-x:auto}.case code{color:#79c0ff;font-size:0.85rem}.case-link{color:#58a6ff;text-decoration:none}.case-link:hover{text-decoration:underline}footer{text-align:center;padding:2rem;color:#6e7681;border-top:1px solid #30363d;margin-top:4rem}
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><span class="lobster">🦞</span><span class="brand">OpenClaw</span></div>
+<ul class="nav-links">
+<li><a href="../index.html">首页</a></li>
+<li><a href="../docs/index.html">文档</a></li>
+<li><a href="../advanced/index.html">进阶</a></li>
+<li><a href="index.html" class="active">案例</a></li>
+<li><a href="../about/index.html">关于</a></li>
+</ul>
+</nav>
+<div class="main">
+<h1 class="section-title">🌳 实战案例</h1>
+<p style="color:#8b949e;margin-bottom:2rem">来自社区的真实项目，激发你的创造力</p>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">🔍</span>
+<h3>PR Review → Telegram 反馈</h3>
+<div class="case-tags"><span class="tag review">review</span><span class="tag github">github</span><span class="tag telegram">telegram</span></div>
+</div>
+<p>OpenCode 完成代码变更后自动打开 PR，OpenClaw 审查代码差异并在 Telegram 中回复"minor suggestions"以及清晰的合并结论（包括需要先修复的关键问题）。</p>
+<p style="color:#8b949e">来源: <a href="#" class="case-link">@bangnokia</a></p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">🍷</span>
+<h3>本地酒窖管理技能</h3>
+<div class="case-tags"><span class="tag skills">skills</span><span class="tag local">local</span></div>
+</div>
+<p>请求 "Robby" (OpenClaw) 创建一个本地酒窖管理技能。Agent 请求 CSV 样本和存储位置，然后快速构建和测试技能（示例中有 962 瓶酒）。</p>
+<p style="color:#8b949e">来源: <a href="#" class="case-link">@prades_maxime</a></p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">🛒</span>
+<h3>Tesco 购物自动驾驶</h3>
+<div class="case-tags"><span class="tag automation">automation</span><span class="tag browser">browser</span></div>
+</div>
+<p>每周自动：根据Meal Plan → 常规物品 → 预订配送时段 → 确认订单。全程无 API，直接浏览器控制。</p>
+<p style="color:#8b949e">来源: <a href="#" class="case-link">@marchattonhere</a></p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">📸</span>
+<h3>SNAG 截图转 Markdown</h3>
+<div class="case-tags"><span class="tag devtools">devtools</span></div>
+</div>
+<p>快捷键截取屏幕区域 → Gemini 视觉识别 → 剪贴板即时获得 Markdown。开发者效率神器。</p>
+<p style="color:#8b949e">来源: <a href="https://github.com/am-will/snag" class="case-link" target="_blank">@am-will</a></p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">🖥️</span>
+<h3>Agents UI</h3>
+<div class="case-tags"><span class="tag ui">ui</span><span class="tag skills">skills</span></div>
+</div>
+<p>桌面应用，跨 Agents、Claude、Codex 和 OpenClaw 管理技能/命令。支持跨平台同步配置。</p>
+<p style="color:#8b949e">来源: <a href="https://releaseflow.net/kitze/agents-ui" class="case-link" target="_blank">@kitze</a></p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">🎤</span>
+<h3>Telegram 语音笔记 (papla.media)</h3>
+<div class="case-tags"><span class="tag voice">voice</span><span class="tag tts">tts</span></div>
+</div>
+<p>包装 papla.media TTS 并作为 Telegram 语音笔记发送（无烦人的自动播放）。</p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">👁️</span>
+<h3>CodexMonitor</h3>
+<div class="case-tags"><span class="tag devtools">devtools</span><span class="tag codex">codex</span></div>
+</div>
+<p>Homebrew 安装的辅助工具，用于列出/检查/监视本地 OpenAI Codex 会话（CLI + VS Code 插件）。</p>
+<p style="color:#8b949e">来源: <a href="https://clawhub.com/odrobnik/codexmonitor" class="case-link" target="_blank">@odrobnik</a></p>
+</div>
+
+<div class="case">
+<div class="case-header">
+<span class="case-icon">🖨️</span>
+<h3>Bambu 3D 打印机控制</h3>
+<div class="case-tags"><span class="tag hardware">hardware</span><span class="tag 3d-printing">3d-printing</span></div>
+</div>
+<p>通过 CLI 控制 Bambu Lab 3D 打印机：开始/暂停/停止打印、获取状态、查看摄像头等。</p>
+<p style="color:#8b949e">来源: <a href="https://clawhub.com/tobiasbischoff/bambu-cli" class="case-link" target="_blank">@tobiasbischoff</a></p>
+</div>
+
+<div class="case" style="border-color:#58a6ff">
+<div class="case-header">
+<span class="case-icon">🎬</span>
+<h3>视频教程</h3>
+</div>
+<p>完整设置教程 (28分钟) - 来自 <strong>VelvetShark</strong></p>
+<iframe width="100%" height="315" src="https://www.youtube-nocookie.com/embed/SaWSPZoPX34" frameborder="0" allowfullscreen style="border-radius:6px;margin-top:1rem"></iframe>
+</div>
+</div>
+<footer><p>OpenClaw 学习站 | 基于官方文档构建</p></footer>
+</body>
+</html>

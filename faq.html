@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ - OpenClaw 学习站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#e0e0e0;background:#0d1117}.navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:rgba(13,17,23,0.95);position:fixed;width:100%;top:0;z-index:100;border-bottom:1px solid #30363d}.logo{display:flex;align-items:center;gap:0.5rem}.lobster{font-size:2rem}.brand{font-size:1.5rem;font-weight:bold;color:#ff7b72}.nav-links{display:flex;list-style:none;gap:2rem}.nav-links a{color:#8b949e;text-decoration:none;transition:color 0.3s}.nav-links a:hover,.nav-links a.active{color:#58a6ff}.main{padding:6rem 2rem 2rem;max-width:900px;margin:0 auto}.section-title{font-size:2rem;margin-bottom:2rem;color:#f0f6fc;border-bottom:1px solid #30363d;padding-bottom:0.5rem}.faq-item{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;margin-bottom:1rem;cursor:pointer;transition:border-color 0.3s}.faq-item:hover{border-color:#58a6ff}.faq-question{color:#ff7b72;font-weight:600;font-size:1.1rem;margin-bottom:0.5rem}.faq-answer{color:#c9d1d9;display:none}.faq-item.open .faq-answer{display:block}.faq-answer code{background:#21262d;padding:0.2rem 0.5rem;border-radius:4px;color:#79c0ff;font-size:0.85rem}.tag{background:#21262d;color:#7ee787;padding:0.2rem 0.5rem;border-radius:4px;font-size:0.75rem;margin-right:0.5rem}.search-box{background:#161b22;padding:1rem;border-radius:6px;border:1px solid #30363d;margin-bottom:2rem}.search-box input{width:100%;padding:0.8rem;background:#21262d;border:1px solid #30363d;border-radius:6px;color:#fff;font-size:1rem}.search-box input:focus{outline:none;border-color:#58a6ff}footer{text-align:center;padding:2rem;color:#6e7681;border-top:1px solid #30363d;margin-top:4rem}
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><span class="lobster">🦞</span><span class="brand">OpenClaw</span></div>
+<ul class="nav-links">
+<li><a href="index.html">首页</a></li>
+<li><a href="docs/index.html">文档</a></li>
+<li><a href="advanced/index.html">进阶</a></li>
+<li><a href="cases/index.html">案例</a></li>
+<li><a href="about/index.html">关于</a></li>
+<li><a href="faq.html" class="active">FAQ</a></li>
+</ul>
+</nav>
+<div class="main">
+<h1 class="section-title">❓ 常见问题</h1>
+<div class="search-box"><input type="text" placeholder="搜索问题..." id="searchInput"></div>
+<div class="faq-list">
+<div class="faq-item" data-keywords="安装 node.js requirements">
+<div class="faq-question">📦 安装 OpenClaw 需要什么环境？</div>
+<div class="faq-answer">
+<p>OpenClaw 需要：</p>
+<ul>
+<li><strong>Node.js 24</strong>（推荐）或 <strong>Node.js 22 LTS</strong> (22.16+)</li>
+<li>一个 AI Provider 的 API Key（如 Anthropic、OpenAI 等）</li>
+<li>5 分钟时间</li>
+</ul>
+<p>支持 macOS、Linux、Windows (WSL2) 系统。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="多设备 手机 iOS Android">
+<div class="faq-question">📱 OpenClaw 支持手机吗？</div>
+<div class="faq-answer">
+<p>支持！OpenClaw 提供 iOS 和 Android 节点：</p>
+<ul>
+<li><strong>iOS 节点：</strong>配对后支持 Canvas、相机、屏幕录制、语音功能</li>
+<li><strong>Android 节点：</strong>支持 Connect/Chat/Voice 标签页、Canvas、相机、设备命令</li>
+</ul>
+<p>配对方法：安装 OpenClaw Node app，扫描 Gateway 上的配对二维码即可。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="语音 语音输入 voice">
+<div class="faq-question">🎤 如何使用语音功能？</div>
+<div class="faq-answer">
+<p>语音功能支持：</p>
+<ul>
+<li><strong>macOS/iOS：</strong>Voice Wake + Talk Mode</li>
+<li><strong>Android：</strong>持续语音（通过 ElevenLabs TTS fallback）</li>
+<li><strong>Telegram：</strong>语音笔记（papla.media TTS）</li>
+</ul>
+<p>在控制台或手机 app 中启用语音功能后，说出"Hey OpenClaw"即可唤醒。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="安全 隐私 数据">
+<div class="faq-question">🔐 OpenClaw 隐私安全吗？</div>
+<div class="faq-answer">
+<p>OpenClaw 是自托管软件，所有数据都保存在你的设备上：</p>
+<ul>
+<li>消息历史保存在 <code>~/.openclaw/agents/&lt;agentId&gt;/sessions</code></li>
+<li>凭证保存在 <code>~/.openclaw/credentials</code></li>
+<li>你可以配置 DM 策略（pairing/allowlist/open）控制谁可以联系你的 Agent</li>
+</ul>
+<p>默认情况下，工具运行在主机上（main session），群组/通道消息运行在 Docker 沙箱中。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="免费 收费 价格">
+<div class="faq-question">💰 OpenClaw 是免费的吗？</div>
+<div class="faq-answer">
+<p><strong>OpenClaw 本身免费</strong>，采用 MIT 许可证。</p>
+<p>但使用 AI Agent 需要：</p>
+<ul>
+<li>API Key 费用（按使用量计费）</li>
+<li>如果你使用 OpenAI/Anthropic 的订阅认证，需要相应订阅</li>
+</ul>
+<p>你可以选择最便宜的模型来降低成本。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="多账户 多个">
+<div class="faq-question">👥 可以同时使用多个账号吗？</div>
+<div class="faq-answer">
+<p>可以！OpenClaw 支持：</p>
+<ul>
+<li><strong>多 Agent：</strong>每个 Agent 有独立的工作空间、会话、认证</li>
+<li><strong>多通道账号：</strong>一个通道可以有多个账号（如两个 WhatsApp 号）</li>
+<li><strong>绑定路由：</strong>将特定通道/账号绑定到特定 Agent</li>
+</ul>
+<p>例如：工作账号绑定到"work" Agent，个人账号绑定到"personal" Agent。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="Docker 沙箱 容器">
+<div class="faq-question">🐳 什么是 Docker 沙箱模式？</div>
+<div class="faq-answer">
+<p>对于非 main session（群组消息、通道消息），OpenClaw 默认在 Docker 容器中运行工具：</p>
+<ul>
+<li><strong>优点：</strong>隔离危险操作，保护主机</li>
+<li><strong>缺点：</strong>需要安装 Docker，部分工具可能受限</li>
+</ul>
+<p>你可以配置 <code>agents.defaults.sandbox.mode</code> 来调整沙箱策略。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="远程访问 外网 SSH">
+<div class="faq-question">🌐 如何从外网访问 OpenClaw？</div>
+<div class="faq-answer">
+<p>几种远程访问方式：</p>
+<ul>
+<li><strong>Tailscale：</strong>推荐，自动配置 VPN</li>
+<li><strong>SSH Tunnel：</strong>安全但配置较复杂</li>
+<li><strong>Web Surface：</strong>直接暴露 Web UI（需要配置认证）</li>
+</ul>
+<p>推荐使用 Tailscale，OpenClaw 可以自动配置。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="技能 skill clawhub">
+<div class="faq-question">🧩 什么是 Skills？如何安装？</div>
+<div class="faq-answer">
+<p>Skills（技能）是扩展 Agent 能力的模块化工具集。</p>
+<p>安装方式：</p>
+<pre><code># 搜索技能
+npx clawhub search weather
+
+# 安装技能
+npx clawhub install weather</code></pre>
+<p>你也可以从 ClawHub（clawhub.com）发现更多社区技能。</p>
+</div>
+</div>
+<div class="faq-item" data-keywords="升级 更新 新版本">
+<div class="faq-question">⬆️ 如何升级 OpenClaw？</div>
+<div class="faq-answer">
+<pre><code>npm install -g openclaw@latest</code></pre>
+<p>然后运行 <code>openclaw doctor</code> 检查配置兼容性。</p>
+</div>
+</div>
+</div>
+</div>
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+item.addEventListener('click',()=>item.classList.toggle('open'));
+});
+document.getElementById('searchInput').addEventListener('input',e=>{
+const q=e.target.value.toLowerCase();
+document.querySelectorAll('.faq-item').forEach(item=>{
+item.style.display=item.dataset.keywords.includes(q)?'block':'none';
+});
+});
+</script>
+<footer><p>OpenClaw 学习站 | 基于官方文档构建</p></footer>
+</body>
+</html>

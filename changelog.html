@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>更新日志 - OpenClaw 学习站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#e0e0e0;background:#0d1117}.navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:rgba(13,17,23,0.95);position:fixed;width:100%;top:0;z-index:100;border-bottom:1px solid #30363d}.logo{display:flex;align-items:center;gap:0.5rem}.lobster{font-size:2rem}.brand{font-size:1.5rem;font-weight:bold;color:#ff7b72}.nav-links{display:flex;list-style:none;gap:2rem}.nav-links a{color:#8b949e;text-decoration:none;transition:color 0.3s}.nav-links a:hover,.nav-links a.active{color:#58a6ff}.main{padding:6rem 2rem 2rem;max-width:900px;margin:0 auto}.section-title{font-size:2rem;margin-bottom:2rem;color:#f0f6fc;border-bottom:1px solid #30363d;padding-bottom:0.5rem}.release{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;margin-bottom:1.5rem}.release-header{display:flex;align-items:center;gap:1rem;margin-bottom:1rem;flex-wrap:wrap}.release-version{background:#238636;color:#fff;padding:0.3rem 0.8rem;border-radius:4px;font-weight:bold}.release-date{color:#8b949e}.release-tag{background:#21262d;color:#7ee787;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.8rem;margin-left:auto}.release h3{color:#f0f6fc;margin-bottom:0.5rem;width:100%}.release ul{margin-left:1.5rem;color:#c9d1d9}.release li{margin:0.3rem 0}.release code{background:#21262d;padding:0.1rem 0.4rem;border-radius:3px;color:#79c0ff;font-size:0.85rem}.feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin-top:1rem}.feature{background:#21262d;padding:1rem;border-radius:6px;border:1px solid #30363d}.feature h4{color:#ff7b72;margin-bottom:0.5rem;font-size:0.95rem}.feature p{color:#8b949e;font-size:0.85rem}footer{text-align:center;padding:2rem;color:#6e7681;border-top:1px solid #30363d;margin-top:4rem}
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><span class="lobster">🦞</span><span class="brand">OpenClaw</span></div>
+<ul class="nav-links">
+<li><a href="index.html">首页</a></li>
+<li><a href="docs/index.html">文档</a></li>
+<li><a href="advanced/index.html">进阶</a></li>
+<li><a href="cases/index.html">案例</a></li>
+<li><a href="about/index.html">关于</a></li>
+<li><a href="faq.html">FAQ</a></li>
+</ul>
+</nav>
+<div class="main">
+<h1 class="section-title">📋 更新日志</h1>
+<div class="release">
+<div class="release-header">
+<span class="release-version">v2026.3.12</span>
+<span class="release-date">2026-03-13</span>
+<span class="release-tag">最新版本</span>
+</div>
+<h3>🎉 本次更新</h3>
+<ul>
+<li>新增 macOS 菜单栏应用，支持 Voice Wake</li>
+<li>改进 Canvas 功能，支持 A2UI</li>
+<li>优化 Tailscale 远程访问配置</li>
+<li>修复多个群组消息路由问题</li>
+</ul>
+</div>
+<div class="release">
+<div class="release-header">
+<span class="release-version">v2026.3.0</span>
+<span class="release-date">2026-03-01</span>
+</div>
+<h3>✨ 新功能</h3>
+<div class="feature-list">
+<div class="feature"><h4>🎤 语音增强</h4><p>支持持续语音对话，改进语音唤醒</p></div>
+<div class="feature"><h4>📱 Android 节点</h4><p>全新 Android 节点应用，支持设备命令</p></div>
+<div class="feature"><h4>🔄 模型回退</h4><p>支持自动切换到备用模型</p></div>
+</div>
+</div>
+<div class="release">
+<div class="release-header">
+<span class="release-version">v2026.2.0</span>
+<span class="release-date">2026-02-01</span>
+</div>
+<h3>🚀 重要更新</h3>
+<ul>
+<li>移除旧版 Claude/Codex/Geminis 支持，专注于 Pi</li>
+<li>新增 Skill 平台 (ClawHub) 集成</li>
+<li>支持 WebChat 直接对话</li>
+<li>改进了多 Agent 路由稳定性</li>
+</ul>
+</div>
+<div class="release">
+<div class="release-header">
+<span class="release-version">v2025.12.0</span>
+<span class="release-date">2025-12-01</span>
+</div>
+<h3>🔧 改进</h3>
+<ul>
+<li>Sessions 压缩，减少存储空间</li>
+<li>改进媒体处理流程</li>
+<li>新增更多通道支持</li>
+</ul>
+</div>
+<div class="release" style="border-color:#30363d;opacity:0.7">
+<div class="release-header">
+<span class="release-version">更早版本</span>
+<span class="release-date">查看完整更新日志</span>
+</div>
+<p style="color:#8b949e">更多历史版本请访问：<a href="https://github.com/openclaw/openclaw/releases" style="color:#58a6ff">GitHub Releases</a></p>
+</div>
+</div>
+<footer><p>OpenClaw 学习站 | 基于官方文档构建</p></footer>
+</body>
+</html>

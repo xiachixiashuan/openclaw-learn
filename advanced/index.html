@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>进阶 - OpenClaw 学习站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#e0e0e0;background:#0d1117}.navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:rgba(13,17,23,0.95);position:fixed;width:100%;top:0;z-index:100;border-bottom:1px solid #30363d}.logo{display:flex;align-items:center;gap:0.5rem}.lobster{font-size:2rem}.brand{font-size:1.5rem;font-weight:bold;color:#ff7b72}.nav-links{display:flex;list-style:none;gap:2rem}.nav-links a{color:#8b949e;text-decoration:none;transition:color 0.3s}.nav-links a:hover,.nav-links a.active{color:#58a6ff}.main{padding:6rem 2rem 2rem;max-width:1200px;margin:0 auto}.section-title{font-size:2rem;margin-bottom:2rem;color:#f0f6fc;border-bottom:1px solid #30363d;padding-bottom:0.5rem}.topic{background:#161b22;padding:1.5rem;border-radius:6px;border:1px solid #30363d;margin-bottom:1.5rem}.topic h3{color:#ff7b72;margin-bottom:0.75rem;font-size:1.2rem}.topic p{color:#c9d1d9;margin-bottom:1rem}.topic pre{background:#21262d;padding:1rem;border-radius:6px;overflow-x:auto;margin-top:0.5rem}.topic code{color:#79c0ff;font-size:0.9rem}.tag{display:inline-block;background:#21262d;color:#7ee787;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.75rem;margin-right:0.5rem}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}@media(max-width:768px){.two-col{grid-template-columns:1fr}}footer{text-align:center;padding:2rem;color:#6e7681;border-top:1px solid #30363d;margin-top:4rem}
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="logo"><span class="lobster">🦞</span><span class="brand">OpenClaw</span></div>
+<ul class="nav-links">
+<li><a href="../index.html">首页</a></li>
+<li><a href="../docs/index.html">文档</a></li>
+<li><a href="index.html" class="active">进阶</a></li>
+<li><a href="../cases/index.html">案例</a></li>
+<li><a href="../about/index.html">关于</a></li>
+</ul>
+</nav>
+<div class="main">
+<h1 class="section-title">🌿 进阶指南</h1>
+<p style="color:#8b949e;margin-bottom:2rem">深入学习高级功能，发挥 OpenClaw 的全部潜力</p>
+
+<div class="topic"><h3>🧠 多 Agent 路由</h3><p>在单个 Gateway 中运行多个完全隔离的 Agent，每个 Agent 有独立的工作空间、会话存储和认证配置。</p><pre><code>{
+  "agents": {
+    "list": [
+      { "id": "work", "workspace": "~/.openclaw/workspace-work" },
+      { "id": "personal", "workspace": "~/.openclaw/workspace-personal" }
+    ]
+  },
+  "bindings": [
+    { "agentId": "work", "channel": "telegram", "account": "work" },
+    { "agentId": "personal", "channel": "telegram", "account": "personal" }
+  ]
+}</code></pre></div>
+
+<div class="topic"><h3>🔐 安全控制</h3><p>通过 DM 策略和群组策略控制谁可以与你的 Agent 交互。</p><p><span class="tag">dmPolicy</span>控制直接消息：pairing（配对）、allowlist（白名单）、open（开放）、disabled（禁用）</p><pre><code>{
+  "channels": {
+    "telegram": {
+      "dmPolicy": "allowlist",
+      "allowFrom": ["tg:123456789"],
+      "groupPolicy": "open",
+      "groupAllowFrom": ["*"]
+    }
+  }
+}</code></pre></div>
+
+<div class="topic"><h3>🔌 插件扩展</h3><p>安装插件以支持更多通道，如 Mattermost。</p><pre><code>npm install @openclaw/plugin-mattermost</code></pre></div>
+
+<div class="topic"><h3>⏰ 定时任务 (Cron)</h3><p>设置自动执行的定时任务，如定期检查、提醒等。</p><pre><code>{
+  "automation": {
+    "cron": [
+      { "schedule": "0 9 * * *", "task": "daily-brief" }
+    ]
+  }
+}</code></pre></div>
+
+<div class="topic"><h3>🪝 Hooks</h3><p>在特定事件触发自定义逻辑，如消息发送前后、工具执行后等。</p><pre><code>{
+  "hooks": {
+    "PreAgentResponse": [{ "type": "filter", "pattern": "badword" }]
+  }
+}</code></pre></div>
+
+<div class="topic"><h3>📱 移动节点</h3><p>配对 iOS 或 Android 设备，实现语音交互、相机拍照、屏幕共享等功能。</p><p>安装 OpenClaw Node app，扫描 Gateway 上的配对二维码即可。</p></div>
+
+<div class="topic"><h3>🏭 模型配置</h3><p>配置主模型和备用模型，设置图像处理参数等。</p><pre><code>{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anthropic/claude-sonnet-4-5",
+        "fallbacks": ["openai/gpt-4o"]
+      },
+      "imageMaxDimensionPx": 1200
+    }
+  }
+}</code></pre></div>
+
+<div class="topic"><h3>☁️ 远程访问</h3><p>通过 SSH、Tailscale 或 Web Surface 实现远程访问 Gateway。</p><p>参考官方文档：<a href="https://docs.openclaw.ai/gateway/remote" style="color:#58a6ff">远程访问配置</a></p></div>
+
+<div class="topic"><h3>🧩 Skills (技能)</h3><p>从 ClawHub 安装或自行创建技能来扩展 Agent 能力。</p><pre><code># 搜索技能
+npx clawhub search weather
+
+# 安装技能
+npx clawhub install weather
+
+# 创建自己的技能
+npx clawhub publish ./my-skill</code></pre></div>
+</div>
+<footer><p>OpenClaw 学习站 | 基于官方文档构建</p></footer>
+</body>
+</html>
